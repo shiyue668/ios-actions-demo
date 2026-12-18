@@ -58,7 +58,7 @@
 /* Begin PBXNativeTarget section */
 		A50000000000000000000001 /* IOSActionsDemo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A70000000000000000000002 /* Build configuration list for PBXNativeTarget "IOSActionsDemo" */;
+			buildConfigurationList = B70000000000000000000002 /* Build configuration list for PBXNativeTarget "IOSActionsDemo" */;
 			buildPhases = (
 				A60000000000000000000001 /* Sources */,
 				A30000000000000000000001 /* Frameworks */,
@@ -82,7 +82,7 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = A70000000000000000000001 /* Build configuration list for PBXProject "IOSActionsDemo" */;
+			buildConfigurationList = B70000000000000000000001 /* Build configuration list for PBXProject "IOSActionsDemo" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -215,7 +215,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A70000000000000000000001 /* Build configuration list for PBXProject "IOSActionsDemo" */ = {
+		B70000000000000000000001 /* Build configuration list for PBXProject "IOSActionsDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A70000000000000000000001 /* Debug */,
@@ -224,7 +224,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A70000000000000000000002 /* Build configuration list for PBXNativeTarget "IOSActionsDemo" */ = {
+		B70000000000000000000002 /* Build configuration list for PBXNativeTarget "IOSActionsDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A70000000000000000000003 /* Debug */,
